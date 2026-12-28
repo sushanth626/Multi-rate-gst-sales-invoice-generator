@@ -1,0 +1,66 @@
+Multi-Rate GST / Sales Invoice Generator Using C
+
+Project Description
+
+The Multi-Rate GST / Sales Invoice Generator is a C programming project that generates sales invoices for multiple products with different GST rates.
+
+It automatically calculates product amounts, GST amounts, and the final invoice total.
+
+Technologies Used
+
+- Programming Language: C
+- Concepts: Structures, Arrays, Loops, Conditional Statements and Functions
+- Compiler: GCC
+
+Features
+
+- Accepts multiple product details.
+- Supports multiple GST rates (0%, 5%, 12%, 18%, 28%).
+- Calculates product-wise GST automatically.
+- Calculates subtotal and total GST.
+- Generates a detailed sales invoice.
+- Displays the grand total.
+
+GST Calculation Formula
+
+Product Amount = Quantity × Price
+
+GST Amount = (Product Amount × GST Rate) / 100
+
+Grand Total = Subtotal + Total GST
+
+How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Compile the C program using GCC:
+
+gcc gst_invoice.c -o gst_invoice
+
+4. Run the program:
+
+./gst_invoice
+
+On Windows, run:
+
+gst_invoice.exe
+
+Sample GST Rates
+
+- 0% GST
+- 5% GST
+- 12% GST
+- 18% GST
+- 28% GST
+
+Project Output
+
+The program displays a sales invoice containing product names, quantities, prices, GST rates, GST amounts, subtotal and grand total.
+
+Author
+
+Your Name
+
+License
+
+This project is available under the MIT License.
